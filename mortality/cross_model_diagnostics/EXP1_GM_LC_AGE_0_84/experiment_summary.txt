@@ -1,0 +1,30 @@
+Experiment: EXP1_GM_LC_AGE_0_84
+Models: ['GM', 'LC']
+Age range: (0, 84)
+
+S1: years=[2019, 2020, 2021, 2022, 2023, 2024]; observations=510
+
+Annual pairwise metrics:
+Component  Year Model_A Model_B  N  Pearson_r  Spearman_rho  Cosine_similarity  Sign_agreement  MAE_difference  RMSE_difference  Standardized_RMSE_symmetric
+       S1  2019      GM      LC 85  -0.000596     -0.338233          -0.014253        0.647059        0.000673         0.000963                     1.454975
+       S1  2020      GM      LC 85   0.858740      0.894964           0.885270        0.470588        0.000671         0.000890                     0.648743
+       S1  2021      GM      LC 85   0.856224      0.908444           0.884699        0.470588        0.000679         0.000918                     0.670839
+       S1  2022      GM      LC 85   0.854286      0.906907           0.882528        0.470588        0.000683         0.000914                     0.666317
+       S1  2023      GM      LC 85   0.669844      0.266704           0.713851        0.258824        0.000712         0.001022                     1.074890
+       S1  2024      GM      LC 85   0.461852      0.162143           0.498534        0.235294        0.000764         0.001089                     1.305101
+
+Panel pairwise metrics:
+Component Year Model_A Model_B   N  Pearson_r  Spearman_rho  Cosine_similarity  Sign_agreement  MAE_difference  RMSE_difference  Standardized_RMSE_symmetric
+       S1  ALL      GM      LC 510     0.7576      0.485281           0.783455         0.42549        0.000697         0.000968                     0.831776
+
+S2: years=[2022, 2023, 2024]; observations=255
+
+Annual pairwise metrics:
+Component  Year Model_A Model_B  N  Pearson_r  Spearman_rho  Cosine_similarity  Sign_agreement  MAE_difference  RMSE_difference  Standardized_RMSE_symmetric
+       S2  2022      GM      LC 85   0.742235      0.539480           0.729970        0.635294        0.000093         0.000172                     0.816992
+       S2  2023      GM      LC 85   0.520897      0.329404           0.523796        0.658824        0.000087         0.000162                     0.979275
+       S2  2024      GM      LC 85   0.570187      0.296738           0.574092        0.588235        0.000109         0.000207                     0.949217
+
+Panel pairwise metrics:
+Component Year Model_A Model_B   N  Pearson_r  Spearman_rho  Cosine_similarity  Sign_agreement  MAE_difference  RMSE_difference  Standardized_RMSE_symmetric
+       S2  ALL      GM      LC 255   0.606165      0.386879           0.606424        0.627451        0.000096         0.000181                     0.896083

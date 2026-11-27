@@ -1,0 +1,30 @@
+﻿Check,Value,Status,Details
+Total observations,432.0,INFO,
+Number of tenors,6.0,PASS,"Observed tenors: SR_10Y, SR_1Y, SR_2Y, SR_3M, SR_5Y, SR_7Y"
+Duplicate Tenor-DATE rows,0.0,PASS,
+Year-DATE consistency mismatches,0.0,PASS,
+SR_3M: observation count,72.0,PASS,Expected 72 monthly observations.
+SR_3M: missing months,0.0,PASS,
+SR_3M: months outside expected range,0.0,PASS,
+SR_1Y: observation count,72.0,PASS,Expected 72 monthly observations.
+SR_1Y: missing months,0.0,PASS,
+SR_1Y: months outside expected range,0.0,PASS,
+SR_2Y: observation count,72.0,PASS,Expected 72 monthly observations.
+SR_2Y: missing months,0.0,PASS,
+SR_2Y: months outside expected range,0.0,PASS,
+SR_5Y: observation count,72.0,PASS,Expected 72 monthly observations.
+SR_5Y: missing months,0.0,PASS,
+SR_5Y: months outside expected range,0.0,PASS,
+SR_7Y: observation count,72.0,PASS,Expected 72 monthly observations.
+SR_7Y: missing months,0.0,PASS,
+SR_7Y: months outside expected range,0.0,PASS,
+SR_10Y: observation count,72.0,PASS,Expected 72 monthly observations.
+SR_10Y: missing months,0.0,PASS,
+SR_10Y: months outside expected range,0.0,PASS,
+Residual: missing values,0.0,PASS,
+RF_Fitted: missing values,0.0,PASS,
+S1R: missing values,0.0,PASS,
+S2R values before 2022,0.0,PASS,Expected NaN before 2022.
+S2R missing values from 2022 onward,0.0,PASS,Expected a monthly S2R value from 2022 onward.
+Maximum absolute difference: S1R vs RF_Fitted,0.0,PASS,
+Maximum absolute difference: S2R vs Residual-S1R,1.27675647831893e-15,PASS,

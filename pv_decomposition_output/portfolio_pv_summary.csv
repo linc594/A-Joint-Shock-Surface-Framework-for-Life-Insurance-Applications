@@ -1,0 +1,5 @@
+Scenario,PV_EUR
+V00: mortality trend + rate trend,13009567.821469044
+V10: mortality shock + rate trend,14364927.529862152
+V01: mortality trend + rate shock,12965473.116270715
+V11: mortality shock + rate shock,14316299.060348867

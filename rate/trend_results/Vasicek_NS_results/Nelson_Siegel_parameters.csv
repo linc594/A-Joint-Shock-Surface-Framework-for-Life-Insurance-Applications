@@ -1,0 +1,8 @@
+﻿Model,ParameterSet,Parameter,Value,Unit,Lambda,TrainingStart,TrainingEnd,MeanMonthlyDrift_percent,AR1Intercept,AR1Coefficient,InnovationSD_percent
+Nelson-Siegel,OverallFactorDrift,beta1_level,1.0883102343077322,percent,0.5,2015-01-30,2018-12-28,0.0046023653217839985,,,
+Nelson-Siegel,OverallFactorDrift,beta2_slope,-1.8518355044138013,percent,0.5,2015-01-30,2018-12-28,-0.01910071051717752,,,
+Nelson-Siegel,OverallFactorDrift,beta3_curvature,-2.245596618373823,percent,0.5,2015-01-30,2018-12-28,-0.010824760426602197,,,
+Nelson-Siegel,OneStepFactorAR1,beta1_level,,factor-specific,0.5,2015-01-30,2018-12-28,,0.24514507822831427,0.8065229589337968,0.23396575422475313
+Nelson-Siegel,OneStepFactorAR1,beta2_slope,,factor-specific,0.5,2015-01-30,2018-12-28,,-0.30288574237137394,0.8376452042643966,0.2160177089854708
+Nelson-Siegel,OneStepFactorAR1,beta3_curvature,,factor-specific,0.5,2015-01-30,2018-12-28,,-0.6266228033598964,0.7712806528269539,0.34746066267288994
+Nelson-Siegel,FixedSpecification,lambda,0.5,per year,0.5,2015-01-30,2018-12-28,,,,

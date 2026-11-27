@@ -1,0 +1,2 @@
+n_rows,n_ages,age_min,age_max,year_min,year_max,duplicate_age_year_rows,zero_or_near_zero_residual_rows,S2_rows_in_2022_2024,max_abs_S2_identity_difference
+516,86,0,85,2019,2024,0,6,258,1.0023449084628488e-16
